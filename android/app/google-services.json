@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "53443595043",
+    "project_id": "mobilepupil-96da1",
+    "storage_bucket": "mobilepupil-96da1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53443595043:android:abb0a93305c808f11dda96",
+        "android_client_info": {
+          "package_name": "com.example.audiosight"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9pLPK2w9VC8qc62XvgmUD3NyKsjRaZzs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53443595043:android:1c9f3d98ccda3de71dda96",
+        "android_client_info": {
+          "package_name": "com.example.mobile_pupil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9pLPK2w9VC8qc62XvgmUD3NyKsjRaZzs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

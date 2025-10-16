@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/alvin/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/alvin/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/alvin/Desktop/audiosight/android/app/.cxx/Debug/3w3u702m/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/alvin/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/alvin/Desktop/audiosight/android/app/.cxx/Debug/3w3u702m/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}
