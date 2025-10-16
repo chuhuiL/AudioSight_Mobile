@@ -1,0 +1,2 @@
+/Users/alvin/Desktop/audiosight/android/app/.cxx/Debug/3g3dq2t5/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/alvin/Desktop/audiosight/android/app/.cxx/Debug/3g3dq2t5/armeabi-v7a/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,26 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-audiosight-dev-d4eb4-authRole",
+      "UnauthRoleArn": "arn:aws:iam::140192304289:role/amplify-audiosight-dev-d4eb4-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::140192304289:role/amplify-audiosight-dev-d4eb4-authRole",
+      "Region": "us-west-1",
+      "DeploymentBucketName": "amplify-audiosight-dev-d4eb4-deployment",
+      "UnauthRoleName": "amplify-audiosight-dev-d4eb4-unauthRole",
+      "StackName": "amplify-audiosight-dev-d4eb4",
+      "StackId": "arn:aws:cloudformation:us-west-1:140192304289:stack/amplify-audiosight-dev-d4eb4/1e3b4a10-44ca-11f0-aa91-06448416608b",
+      "AmplifyAppId": "d1vv925hrvha0n"
+    },
+    "categories": {
+      "storage": {
+        "s3b881c829": {}
+      },
+      "auth": {
+        "audiosight8fb0d04b": {}
+      },
+      "api": {
+        "audiosight": {}
+      }
+    }
+  }
+}
